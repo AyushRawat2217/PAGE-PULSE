@@ -1,6 +1,18 @@
 # 📄 Page Pulse
 
-Page Pulse is a full-stack web application that audits a webpage by accepting a URL and returning useful information about the page, including its HTTP status, response time, title, meta description, H1 count, images missing alt text, and approximate word count.
+# 📄 Page Pulse
+
+A lightweight full-stack website auditing tool built with React, Express, Axios, and Cheerio.
+
+## Live Demo
+
+**Frontend:** https://page-pulse-lboy.vercel.app/
+
+**Backend:** https://page-pulse-k3ay.onrender.com
+
+## GitHub Repository
+
+https://github.com/AyushRawat2217/PAGE-PULSE
 
 This project was built as part of the **Digital Heroes Software Development Internship Task**.
 
